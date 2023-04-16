@@ -37,19 +37,13 @@ People from various fields like mining , military , or other often come across s
 
 
 
+
+
+### Resources
+
+1.https://github.com/marsiitr/Rope-Climbing-Robot
 ![ropeclimbing](https://user-images.githubusercontent.com/130591009/232332714-43461ed8-1691-4004-a162-54fec0896aee.jpg)
 
-![image](https://user-images.githubusercontent.com/130591009/232334862-fd2de871-4c87-4e26-910f-51f1c6f66e28.png)
-
-The assembly consists of two wheels attached to a rectangular metal sheet which is attached to the lead screw nut .
-The wheels are connected to the sheet with 3-D printed supports , bearings and shafts such that they are free to rotate about the shaft .
-To grip the rope , sliding roller assembly has to ascend on a lead screw , for that a spur gear is attached to the lead screw on the rear side . An encoder and motor are also attached sideways such that the lead screw attached to the spur gear simultaneously runs the spur gear attached to the encoder and the motor.
-For the working of the assembly , when the motor rotates , the spur gear rotates the lead screw which in turn rotates the encoder shaft through the trail of gears . The information of number of the rotations which the motor has to perform is already calculated and fitted into the encoder . Thus we can grip the rope.
-To prevent the sliding roller assembly to deviate from its path in a rotatory motion it is supported with a slider assembly. The slider is created with a shaft and a rectangular box which can slide on it . It is connected to "SRE" by a L hinge.
-The slider also creates a second support for the lead screw . Otherwise the lead screw will deviate from its position.
-After gripping the rope firmly, the bot has to climb the rope . The basic principal used along the rope is rolling.
-The design consists of a DC motor which is connected to three spur gear asssembly . The end gears are connected to each wheel . The design consists of two wheel pairs on either side of the rope.
-The wheels rolls on the surface of the rope which is powered by a DC motor (motor should provide high torque and power). In presence of sufficient friction between the wheels and the rope , the robot traverses the rope .
 
 ### Materials and cost structure
 
@@ -64,5 +58,7 @@ Lead screw | 1 | 600
 Materials for body | 1 | 1230
 Manufacturing | 1 | 600
 total |   | 4775|
+
+2.https://github.com/NERDS-PROJECTS/Rope-Climbing-Robot
 
 
