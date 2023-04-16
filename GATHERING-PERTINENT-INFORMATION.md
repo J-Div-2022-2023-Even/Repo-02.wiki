@@ -40,25 +40,10 @@ People from various fields like mining , military , or other often come across s
 
 
 ### Resources
+1.https://github.com/karansoni1072002/Rope-Climbing-Bot/blob/main/Rope%20Climbing%20Bot%20-%20Report.pdf
 
-1.https://github.com/marsiitr/Rope-Climbing-Robot
-![ropeclimbing](https://user-images.githubusercontent.com/130591009/232332714-43461ed8-1691-4004-a162-54fec0896aee.jpg)
+2.https://github.com/marsiitr/Rope-Climbing-Robot
 
-
-### Materials and cost structure
-
-materials | quantity | cost
--- | -- | --
-Arduino UNO | 1 | 425
-Lipo battery | 1 | 1100
-Motor controller | 1 | 160
-Ultrasonic sensor | 2 | 360
-DC motor | 2 | 300
-Lead screw | 1 | 600
-Materials for body | 1 | 1230
-Manufacturing | 1 | 600
-total |   | 4775|
-
-2.https://github.com/NERDS-PROJECTS/Rope-Climbing-Robot
+3.https://github.com/NERDS-PROJECTS/Rope-Climbing-Robot
 
 
