@@ -1,3 +1,4 @@
+### ROPE WALKING BOT
 A rope-walking bot is a robot that is designed to walk or balance on a rope. These robots typically use a combination of sensors, motors, and algorithms to maintain their balance and stability while navigating along the rope or cable.
 Rope walking bots can be used for a variety of applications, such as inspecting power lines or other hard-to-reach structures, or for entertainment purposes in circus or performance shows. Some designs of rope walking bots may also be used for search and rescue operations in rugged or hazardous terrain.
 Overall, rope walking bots are an interesting and challenging area of robotics research, as they require precise control and coordination to navigate safely and effectively along a narrow path.
