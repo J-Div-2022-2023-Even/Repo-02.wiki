@@ -3,7 +3,7 @@ A rope-walking bot is a robot that is designed to walk or balance on a rope. The
 Rope walking bots can be used for a variety of applications, such as inspecting power lines or other hard-to-reach structures, or for entertainment purposes in circus or performance shows. Some designs of rope walking bots may also be used for search and rescue operations in rugged or hazardous terrain.
 Overall, rope walking bots are an interesting and challenging area of robotics research, as they require precise control and coordination to navigate safely and effectively along a narrow path.
 ### Some of the uses of rope walking bot
-1. Entertainment: Rope walking bots can be used for entertainment purposes, such as in circus or acrobatic performances.
+1.Entertainment: Rope walking bots can be used for entertainment purposes, such as in circus or acrobatic performances.
 2.Military and defence: Rope climbing bots can be used for military purposes, such as scaling walls or cliffs during rescue missions.
 3.Industrial inspections: Rope walking bots can be used to inspect machinery, pipelines, and other equipment in industrial settings.
 4.Power line inspection: Rope walking bots can be used to inspect high-voltage power lines, which can be dangerous for human workers. The bots can navigate along the lines to detect and repair any damage or issues.
