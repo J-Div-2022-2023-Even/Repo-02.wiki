@@ -19,6 +19,8 @@ Overall, rope walking bots are an interesting and challenging area of robotics r
 1. [Tightrope-walking powered Gyroscope](https://www.youtube.com/watch?v=XdVXrno-3B4)
 2. [How does a gyroscope work?](https://www.youtube.com/watch?v=zbdrqpXb-fY)
 3. [DIY 1](https://www.youtube.com/watch?v=ITJvy-HNXKY)
+4. [DIY Zipline bot PART-1](https://youtu.be/vaK8PrcZtYE)
+5. [DIY Zipline bot PART-2](https://youtu.be/SpRBj7fPQjU)
  ## DIFFERENT COMPONENTS REQUIRED FOR ROPE WALKING BOT
 |SL.NO|COMPONENTS OR PARTS|MECHANISM|LINKS|
 |---|---|---|---|
