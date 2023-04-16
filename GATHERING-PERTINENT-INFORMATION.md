@@ -3,12 +3,19 @@ A rope-walking bot is a robot that is designed to walk or balance on a rope. The
 Rope walking bots can be used for a variety of applications, such as inspecting power lines or other hard-to-reach structures, or for entertainment purposes in circus or performance shows. Some designs of rope walking bots may also be used for search and rescue operations in rugged or hazardous terrain.
 Overall, rope walking bots are an interesting and challenging area of robotics research, as they require precise control and coordination to navigate safely and effectively along a narrow path.
 ### Some of the uses of rope walking bot
-1. Inspection and maintenance of high-rise buildings, bridges, and power lines
-2. Entertainment: Rope walking bots can be used for entertainment purposes, such as in circus or acrobatic performances.
-3. Military and defence: Rope climbing bots can be used for military purposes, such as scaling walls or cliffs during rescue missions.
-4. Exploration: Rope walking bots can be used for exploring difficult-to-reach areas such as caves, cliffs, or mountainous terrain.
-5. Industrial inspections: Rope walking bots can be used to inspect machinery, pipelines, and other equipment in industrial settings.
-## resources we used to understand the working and construction of rope walking robot
+1. Entertainment: Rope walking bots can be used for entertainment purposes, such as in circus or acrobatic performances.
+2. Military and defence: Rope climbing bots can be used for military purposes, such as scaling walls or cliffs during rescue missions.
+3. Industrial inspections: Rope walking bots can be used to inspect machinery, pipelines, and other equipment in industrial settings.
+4. Power line inspection: Rope walking bots can be used to inspect high-voltage power lines, which can be dangerous for human workers. The bots can navigate along the lines to detect and repair any damage or issues.
+5.Wind turbine inspection: Rope walking bots can be used to inspect the blades and components of wind turbines, which can be located at great heights and in remote locations.
+6.Building maintenance: Rope walking bots can be used for maintenance tasks on tall buildings, such as window cleaning, painting, or repairing façades.
+7.Bridge inspection: Rope walking bots can be used to inspect the undersides of bridges, which can be difficult or dangerous for humans to access.
+8.Firefighting: Rope walking bots can be used in firefighting operations, to navigate through burning buildings or to reach otherwise inaccessible areas.
+9.Search and rescue: Rope walking bots can be used for search and rescue operations in rugged or hazardous terrain, such as steep cliffs or mountainsides.
+10.Agriculture: Rope walking bots can be used in agriculture to inspect crops, apply pesticides or fertilizers, or perform other tasks that require access to tall plants.
+11.Mining: Rope walking bots can be used in mining operations, to navigate through narrow tunnels or to inspect equipment located at heights or in dangerous areas.
+
+## Resources we used to understand the working and construction of rope walking robot
 1. [Tightrope-walking powered Gyroscope](https://www.youtube.com/watch?v=XdVXrno-3B4)
 2. [How does a gyroscope work?](https://www.youtube.com/watch?v=zbdrqpXb-fY)
 3. [DIY 1](https://www.youtube.com/watch?v=ITJvy-HNXKY)
