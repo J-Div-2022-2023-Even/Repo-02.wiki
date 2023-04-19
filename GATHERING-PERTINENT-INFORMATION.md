@@ -1,4 +1,7 @@
 ### ROPE WALKING BOT
+### Motivation 
+People from various fields like mining , military , or other often come across situations where they can not get direct access to certain area say inside a cave in a mine . There was a need of rope climbing robot which uses a single rope and can reach easily to any desired place in any terrain and most of the robots we come across uses double rope and are difficult to use. Also many day to day households work can be done easily with a rope climbing robot and thus we need a robot which can used in daily lives.
+
 A rope-walking bot is a robot that is designed to walk or balance on a rope. These robots typically use a combination of sensors, motors, and algorithms to maintain their balance and stability while navigating along the rope or cable.
 Rope walking bots can be used for a variety of applications, such as inspecting power lines or other hard-to-reach structures, or for entertainment purposes in circus or performance shows. Some designs of rope walking bots may also be used for search and rescue operations in rugged or hazardous terrain.
 Overall, rope walking bots are an interesting and challenging area of robotics research, as they require precise control and coordination to navigate safely and effectively along a narrow path.
@@ -29,11 +32,6 @@ Overall, rope walking bots are an interesting and challenging area of robotics r
 |3.|ARDUINO|CONTROLS ALL COMPONENTS AND RUNS THE CODE THAT ENABLES TO BALANCE AND MOVE THE ROBOT ALONG IT||
 |4.|STRUCTURAL COMPONENTS|FOR STUDY AND LIGHTWEIGHT STRUCTURE||
 |5.|GYROSCOPE|TO BALANCE ON ROPE||
-
-### Rope climbing bot
-
-### Motivation 
-People from various fields like mining , military , or other often come across situations where they can not get direct access to certain area say inside a cave in a mine . There was a need of rope climbing robot which uses a single rope and can reach easily to any desired place in any terrain and most of the robots we come across uses double rope and are difficult to use. Also many day to day households work can be done easily with a rope climbing robot and thus we need a robot which can used in daily lives.
 
 
 
