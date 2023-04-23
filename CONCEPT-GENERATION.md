@@ -1,9 +1,9 @@
-## 1.Function from user's perspective:
+## 1.**Function from user's perspective:**
 |SL.NO|FUNCTION|
 |---|---|
 |1.|The bot should be able to walk on the rope.||
 |2.|The bot should be able to carry the load from one to other point without causing any damage to the load||
-## 2.Function from designer perspective:
+## 2.Function from designer's perspective:
 |SL.NO|FUNCTION|
 |---|---|
 |1.|Indicator(to indicate whether it is on or off)||
