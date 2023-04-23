@@ -17,8 +17,7 @@
 |9.|Releasing the load||
 |10.|Indication -completion||
 ## Morphological Chart:
-(https://docs.google.com/document/d/1m1ItOeBIQFvYfR159jJO3A0VewPYtGsHAmZFjKKym5c/edit)
-
+![](blob:https://web.whatsapp.com/e908cde1-3228-483b-aedc-34fd45255a27)
 
 
 
