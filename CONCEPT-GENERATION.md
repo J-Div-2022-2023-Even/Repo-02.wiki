@@ -17,8 +17,10 @@
 |9.|Releasing the load||
 |10.|Indication -completion||
 ## Morphological Chart:
+![e908cde1-3228-483b-aedc-34fd45255a27](https://user-images.githubusercontent.com/130633248/233863025-ca3fb183-dc90-450f-8a69-98bed1df7d60.jpg)
 
-https://docs.google.com/document/u/0/?authuser=0&usp=docs_web
+
+
 
 
 
