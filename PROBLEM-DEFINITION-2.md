@@ -1,0 +1,19 @@
+|SLNO|QUESTIONS|ANSWERS|CATEGORY|
+|----|---------|-------|--------|
+|01  |What is the budget for the rope walking bot?|The budget should not exceed more than Rs 5000| CONSTRAINT |
+|02  |What must be the weight of the bot?|It should be as light as possible as it walks on rope. | OBJECTIVE |
+|03  |What is the purpose of the rope walking bot?| To carry the load from one point to another point.| FUNCTION |
+|04  |What are the environmental condition in which the bot should operate?|It should operate in the extreme conditions as well.| OBJECTIVE |
+|05  |What should be the battery backup of the bot?|2-4hrs| CONSTRAINT |
+|06  |Do you need the bot should detect the obstacles?|Yes, it should be placed with sensor to detect obstacles| OBJECTIVE |
+|07  |How should be the motion of bot?|The motion is linear trajectory| |
+|08  |Should it move in horizontal or vertical direction?| Horizontal direction| OBJECTIVE |
+|09  |What should be the weight of bot?|1-2kg| CONSTRAINT |
+|10  |What is time span required for manufacturing processes?|Within 3 months| CONSTRAINT |
+|11  |Is it easy to operate the bot?|Easy operate| OBJECTIVE |
+|12  |What age group people can use the bot?|Above 14yrs| CONSTRAINT |
+|13  |Can it be stopped in the middle of the rope?|Yes, it is possible| FUNCTION |
+|14  |Do you need the bot to be solar powered?|No| OBJECTIVE |
+|15  |What is the application of the rope walking bot?|Remote areas, military, search & rescue operation, entertainment(circus), wind turbine inspection,  mining(narrow tunnels)| OBJECTIVE |
+|16  |Which do you emphasize more accuracy or time consumption?| Accuracy, but try to balance both| OBJECTIVE |
+|17  |Can the bot recognize items in its path and stop immediately?|Yes, it can recognize items & stop immediately| FUNCTION |
