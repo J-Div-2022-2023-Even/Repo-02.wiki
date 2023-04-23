@@ -16,9 +16,8 @@
 |8.|Whenever there is obstacle, the bot should detect it and should stop automatically||
 |9.|Releasing the load||
 |10.|Indication -completion||
-## 3.Morphological Ch
-![8d050aaf-9360-46ec-8f17-20555459626d](https://user-images.githubusercontent.com/130633248/233863483-a8b1258a-702d-4632-80ff-f84b2f529645.jpg)
-art:
+## 3.Morphological Chart:
 ![399b44de-fc51-48cb-91bc-c034d93acbac](https://user-images.githubusercontent.com/130633248/233863448-2046badc-21f5-44b0-808e-1ac11d5b22c1.jpg)
+![8d050aaf-9360-46ec-8f17-20555459626d](https://user-images.githubusercontent.com/130633248/233863483-a8b1258a-702d-4632-80ff-f84b2f529645.jpg)
 
 
