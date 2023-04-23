@@ -12,6 +12,12 @@
 |4.|Indicating weight of load||
 |5.|Gripping the bot over the rope||
 |6.|Movement mechanism||
+|7.|Should show speed of the bot and the distance travelled||
+|8.|Whenever there is obstacle, the bot should detect it and should stop automatically||
+|9.|Releasing the load||
+|10.|Indication -completion||
+
+
 
 
 
