@@ -1,4 +1,4 @@
-## 1.**Function from user's perspective:**
+## 1.Function from user's perspective:
 |SL.NO|FUNCTION|
 |---|---|
 |1.|The bot should be able to walk on the rope.||
