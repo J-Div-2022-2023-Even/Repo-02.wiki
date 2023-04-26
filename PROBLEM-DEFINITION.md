@@ -1,6 +1,6 @@
 |SLNO|QUESTIONS|ANSWERS|CATEGORY|
 |----|---------|-------|--------|
-|01  |What is the budget for the rope walking bot?|The budget should not exceed more than Rs 5000| CONSTRAINT |
+|01  |What is the budget for the rope walking bot?|The budget should not exceed more than Rs 4000| CONSTRAINT |
 |02  |What must be the weight of the bot?|It should be as light as possible as it walks on rope. | OBJECTIVE |
 |03  |What is the purpose of the rope walking bot?| To carry the load from one point to another point.| FUNCTION |
 |04  |What are the environmental condition in which the bot should operate?|It should operate in the extreme conditions as well.| OBJECTIVE |
