@@ -14,7 +14,9 @@
 |6.|Whenever there is obstacle, the bot should detect it and should stop automatically||
 |7.|Indication -completion||
 ## 3.Morphological Chart:
-![399b44de-fc51-48cb-91bc-c034d93acbac](https://user-images.githubusercontent.com/130633248/233863448-2046badc-21f5-44b0-808e-1ac11d5b22c1.jpg)
+<img width="476" alt="Screenshot 2023-04-27 005943" src="https://user-images.githubusercontent.com/130591009/234683207-0145294e-bf5f-4383-82e5-a49b2e214cc6.png">
+C:\Users\bhumi\OneDrive\Pictures\Screenshots\Screenshot 2023-04-27 010013.png
+
 ![8d050aaf-9360-46ec-8f17-20555459626d](https://user-images.githubusercontent.com/130633248/233863483-a8b1258a-702d-4632-80ff-f84b2f529645.jpg)
 
 
