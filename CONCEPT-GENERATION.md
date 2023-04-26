@@ -15,8 +15,7 @@
 |7.|Indication -completion||
 ## 3.Morphological Chart:
 <img width="476" alt="Screenshot 2023-04-27 005943" src="https://user-images.githubusercontent.com/130591009/234683207-0145294e-bf5f-4383-82e5-a49b2e214cc6.png">
-C:\Users\bhumi\OneDrive\Pictures\Screenshots\Screenshot 2023-04-27 010013.png
+<img width="475" alt="Screenshot 2023-04-27 010013" src="https://user-images.githubusercontent.com/130591009/234685630-e7d514a5-543d-41b9-ba8c-5825b8b1089c.png">
 
-![8d050aaf-9360-46ec-8f17-20555459626d](https://user-images.githubusercontent.com/130633248/233863483-a8b1258a-702d-4632-80ff-f84b2f529645.jpg)
 
 
