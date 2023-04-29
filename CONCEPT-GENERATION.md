@@ -8,7 +8,7 @@
 |---|---|
 |1.|Indicator(to indicate whether it is on or off)||
 |2.|Carrying up the load||
-|3.|Indicating weight of load||
+|3.|Indicate when bot is overloaded||
 |4.|Gripping the bot over the rope||
 |5.|Movement mechanism||
 |6.|Whenever there is obstacle, the bot should detect it and should stop automatically||
