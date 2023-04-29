@@ -1,3 +1,11 @@
+## Problem Definition:
+There is a need for the construction of a light-weighted of 1-2kg, user-friendly, battery-operated bot which can operate in extreme environmental conditions and its application is used in remote areas, military, search and rescue, entertainment(circus), wind turbine inspection, mining(narrow tunnels)that can walk on the rope with a load of any shape which can transverse in a horizontal direction whose movement can be controlled, can detect obstacles and stop immediately. The bot can indicate the on/completion of the process/detection of obstacles. It can release the load at multiple points in its trajectory and it is controlled remotely the notification will be sent to the handler if there is any problem in the machine. the bot must be able to work for a minimum period of 2-3 hours continuously, the bot can able to carry load upto 100 grams .The bot's budget must be less than Rs 4000 and it must be constructed within 3 months.
+
+
+
+
+
+
 |SLNO|QUESTIONS|ANSWERS|CATEGORY|
 |----|---------|-------|--------|
 |01  |What is the budget for the rope walking bot?|The budget should not exceed more than Rs 4000| CONSTRAINT |
@@ -18,5 +26,3 @@
 |16  |Which do you emphasize more accuracy or time consumption?| Accuracy, but try to balance both| OBJECTIVE |
 |17  |Can the bot recognize items in its path and stop immediately?|Yes, it can recognize items & stop immediately| FUNCTION |
 |18  |How much load the bot can be able to carry?| The bot can be able to carry load upto 100 grams.| CONSTRAINTS |
-## Problem Definition:
-There is a need for the construction of a light-weighted of 1-2kg, user-friendly, battery-operated bot which can operate in extreme environmental conditions and its application is used in remote areas, military, search and rescue, entertainment(circus), wind turbine inspection, mining(narrow tunnels)that can walk on the rope with a load of any shape which can transverse in a horizontal direction whose movement can be controlled, can detect obstacles and stop immediately. The bot can indicate the on/completion of the process/detection of obstacles. It can release the load at multiple points in its trajectory and it is controlled remotely the notification will be sent to the handler if there is any problem in the machine. the bot must be able to work for a minimum period of 2-3 hours continuously, the bot can able to carry load upto 100 grams .The bot's budget must be less than Rs 4000 and it must be constructed within 3 months.
