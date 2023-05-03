@@ -6,10 +6,10 @@
 
 |Ojectives|Weights|
 |---------|-------|
-|Hygiene|4|
-|Complexity|9|
+|Safety|9|
+|Ease of use|6|
 |Portability|7|
-|User friendly|8|
-Cost|5|
+|Use of standard parts|8|
+Cost|6|
 
 ### Write Pugh chart for The 5 Alternative Designs
