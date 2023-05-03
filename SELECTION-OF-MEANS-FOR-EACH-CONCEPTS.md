@@ -2,7 +2,7 @@
 |-------------|-----------|-----------|-----------|-----------|-----------|
 |Detection of obstacles|         |        | IR sensor |       |           |
 |Switch on & switch off|         |        |Rocker switch|     |           |
-|Gripping on rope|               |        |Crawlers|          |           |
+|Gripping on rope|               |        |Arm rope grip|          |           |
 |Indication|                     |        | Buzzer |          |           |
 |Power supply|                   |        |Battery|           |           |
 |Carrying load through|          |        |Cloth bag or basket|    |      |
