@@ -1,2 +1,11 @@
-|CONSUMABLE|SPECIFICATION PER BOM|||||QUANTITY|TOTAL|UNIT EE|TOTAL EE(MJ)|
-|----------|LENGTH|BREADTH|VOLUME|WEIGHT IN kg||VOLUME|WEIGHT|MT/m^3|MJ/mg||
+| CONSUMABLES | SPECIFICATION AS PER BOM | | | | | QTY | TOTAL | | | TOTAL EE |
+|-------------|--------------------------|-|-|-|-|-----|-------|-|-|----------|
+| | l(cm) | b(cm) | t(cm) | v(cm^3) | wt(kg) | | total vol | wt(kg) | unit ee(MJ/kg) | MJ of the  product |
+| arcylic sheets | 0.188 | 0.1680 | 0.4 | 0.01263*10^-4 | 0.014966 | 1 | 0.01263*10^-4 | 0.014966 | 117 |0.0001477 |
+| foam sheet(top and bottom) | 0.185 | 0.168 | 0.4 | 0.012432*10^-4 | 0.012432*10^-4 | 2 | 0.024864*10^-4 | 0.024864*10^-4 | 85 |0.00021134|
+| side walls(foam sheet) | 0.85 | 1.9 | 0.4 | 0.646 | 0.646 | 4 | 2.584 | 2.584 | 85 |0.021964| 
+| aluminium rod | 1.45 | | 1.2 | 1.63908*10^-4 | 4.425516*10^-4 | 4 | 6.5563*10^-4 | 17.7020*10^-4 | 230 |0.1507949| 
+| shaft(aluminium rod) | 1.3 | | 0.06 | 0.117 | 0.3159 | 2 | 0.234 | 0.6318 | 230 |0.005382|
+| nuts and blots(2mm) | 2 | | 0.2 | 0.0628 | 0.4944 | 32 | 2.0096 | 15.823 | 153 |0.03074688|
+| U-clamp | | | 0.015 | | | 1 | | | |
+| L-clamp | | | 0.05 | | | 12 | | | |
